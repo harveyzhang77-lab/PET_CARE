@@ -1,0 +1,34 @@
+# OS and editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+tmp/
+temp/
+cache/
+.cache/
+
+# Dependency and build output folders
+node_modules/
+dist/
+build/
+.next/
+.vite/
+
+# Local environment files
+.env
+.env.*
+
+# Unrelated local project in this workspace
+todo-reminder-react/
+
+# Raw reference screenshot not used by the page
+assets/map-yuefu-home.png
