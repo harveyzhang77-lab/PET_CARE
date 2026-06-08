@@ -22,6 +22,8 @@ dist/
 build/
 .next/
 .vite/
+out/
+.vercel/
 
 # Local environment files
 .env
@@ -29,6 +31,3 @@ build/
 
 # Unrelated local project in this workspace
 todo-reminder-react/
-
-# Raw reference screenshot not used by the page
-assets/map-yuefu-home.png
