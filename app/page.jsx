@@ -309,10 +309,6 @@ export default function Home() {
                     </select>
                   </label>
                   <label className="full">
-                    期望到店时间
-                    <input type="datetime-local" name="preferred-time" />
-                  </label>
-                  <label className="full">
                     备注
                     <textarea name="notes" placeholder="可填写毛结、皮肤敏感、怕吹风等情况"></textarea>
                   </label>
